@@ -1,0 +1,8 @@
+{
+  "id": "sample-addon",
+  "name": "Sample Addon",
+  "version": "1.0.0",
+  "description": "A sample addon for testing",
+  "main": "index.js",
+  "author": "VibeCoding"
+}

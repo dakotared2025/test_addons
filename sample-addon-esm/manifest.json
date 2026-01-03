@@ -1,0 +1,9 @@
+{
+  "id": "sample-addon-esm",
+  "name": "Sample Addon (ESM)",
+  "version": "1.0.0",
+  "description": "A sample addon using ES Module format",
+  "main": "index.mjs",
+  "type": "module",
+  "author": "VibeCoding"
+}
